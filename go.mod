@@ -31,7 +31,7 @@ require (
 	github.com/hashicorp/go-hclog v1.6.3
 	github.com/hashicorp/go-plugin v1.7.0
 	github.com/hashicorp/go-retryablehttp v0.7.8
-	github.com/jackc/pgx/v5 v5.8.0
+	github.com/jackc/pgx/v5 v5.9.0
 	github.com/jlaffaye/ftp v0.2.0
 	github.com/klauspost/compress v1.18.4
 	github.com/lithammer/shortuuid/v4 v4.2.0
